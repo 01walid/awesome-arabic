@@ -188,6 +188,7 @@ Data, databases and content related or useful to Arabic projects.
 * [informatic-ar](http://informatic-ar.com/) - Arabic content about programming concepts, algorithms, AI ..etc.
 
 * [Ruby 3arabi](https://ruby3arabi.herokuapp.com/) - Learn Ruby in Arabic.
+* [Talqeen Dev](https://talqeen.scouthub.dev/) - A free, Arabic-first platform for learning to build software with AI. It has ready prompts, a Claude Code library with the licence of every item, and learning paths that end with a project.
 
 ## Communities
 * [LinuxAC](http://www.linuxac.org/) - Linux Arabic Community
