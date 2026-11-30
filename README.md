@@ -23,6 +23,7 @@ A curated list of awesome projects, libraries, tools, fonts, and dev/design reso
 * [I18n](https://github.com/softvenue/i18n) - A Repository to provide arabic translation for technical terms.
 * [arabicString](https://github.com/ahmads/arabicString) - A Javascript library that extends the native String object with methods to help when dealing with Arabic strings for node and the browser.
 * [Arli](http://elkebirmed.github.io/arli/) - JavaScript tools for an Arabic development.
+* * [arabic-match](https://github.com/adawat-ar/arabic-match) - Arabic text normalization and typo-tolerant fuzzy matching: hamza/ta marbuta unification, confusable letters, wrong keyboard layout fixing, and highlighting inside diacritized text.
 * [bidiweb](https://github.com/hasenj/bidiweb) - Determine the base direction of paragraphs and adjust them accordingly.
 * [Hijri Converter](https://github.com/dalwadani/hijri-converter) - Convert between Hijri (Um Alqura) and Gregorian [NPM](https://www.npmjs.com/package/hijri-converter).
 * [miraath-calculator](https://github.com/up2gpt-commits/miraath-calculator) - Islamic inheritance calculator (علم المواريث) based on Quranic shares [NPM](https://www.npmjs.com/package/miraath-calculator).
