@@ -82,6 +82,7 @@ CSS frameworks and resources that support RTL layout.
 ## Text rendering
 * https://github.com/harfbuzz/harfbuzz - A Text shaping engine
 * https://github.com/HOST-Oman/libraqm - A library for complex text layout
+* [RTL PDF](https://rtlpdf.com/ar) - Free web tool that makes PDFs with correctly joined Arabic, Persian and Urdu letters and right to left lines, plus Arabic PDF tools.
 
 ## Fonts
 
