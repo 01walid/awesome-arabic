@@ -182,6 +182,7 @@ Data, databases and content related or useful to Arabic projects.
 ## Awesome content
 
 * [ar-python](http://www.ar-python.com/) - Learn Python in Arabic.
+* [Awesome AI بالعربي](https://github.com/Hussain-2050/awesome-ai-arabic) - A curated list of the best Arabic-language resources for learning artificial intelligence.
 * [Colors Lab](http://www.colorslab.net/) - UX/UI philosophy in Arabic.
 * [Hsoub Academy](http://academy.hsoub.com/) - Hight quality tutorials about programing, DevOps, UX and Design, Freelancing...
 * [Hsoub I/O](https://io.hsoub.com/) - The Arabic Reddit-like.
