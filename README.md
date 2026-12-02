@@ -99,6 +99,7 @@ Freely available Arabic Fonts.
 ## Markdown
 * [Simple Markdown Editor](https://github.com/ahmadajmi/markdown-arabic) - Write Markdown in Arabic.
 * [SimpleMDE - Markdown Editor (RTL)](https://github.com/imAbdelhadi/simplemde-rtl) - A simple, beautiful, and embeddable JavaScript Markdown editor. Delightful editing for beginners and experts alike. Features built-in autosaving and spell checking.
+* [Arabic on GitHub](https://github.com/alequab/al-arabiya-arabic-on-github) - A tested guide to writing Arabic (RTL) on GitHub: READMEs, issues, titles and release notes, with a Markdown checker and right-to-left picture tools.
 
 ## Natural Language Processing
 
