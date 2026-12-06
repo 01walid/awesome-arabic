@@ -188,6 +188,7 @@ Data, databases and content related or useful to Arabic projects.
 * [informatic-ar](http://informatic-ar.com/) - Arabic content about programming concepts, algorithms, AI ..etc.
 
 * [Ruby 3arabi](https://ruby3arabi.herokuapp.com/) - Learn Ruby in Arabic.
+* [Burhan](https://mtg9ing.github.io/burhan-js/) - Arabic JavaScript reference: every example runs in the browser with its real output, with an exercise after each lesson.
 
 ## Communities
 * [LinuxAC](http://www.linuxac.org/) - Linux Arabic Community
