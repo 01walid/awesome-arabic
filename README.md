@@ -200,6 +200,7 @@ Data, databases and content related or useful to Arabic projects.
 
 Useful libraries or tools that don't fit in the categories above.
 
+* [HumanPen](https://humanpen.net) - Native in-place rewrite for Word/PowerPoint in Arabic and other languages; formatting preserved. Skill: [humanpen-skill](https://github.com/humanpen/humanpen-skill). MCP: [humanpen-mcp](https://github.com/humanpen/humanpen-mcp).
 * [SemVer (Semantic Versioning)](http://semver.org/lang/ar/) specs in Arabic.
 * [Thawab](https://github.com/ojuba-org/thawab) - Thawab Arabic/Islamic encyclopedia system.
 * [Alpine.js 2.x documentation in Arabic](https://github.com/imAbdelhadi/alpinejs) - ترجمة توثيق مكتبة Alpine.js باللغة العربية.
