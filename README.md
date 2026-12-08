@@ -52,6 +52,7 @@ A curated list of awesome projects, libraries, tools, fonts, and dev/design reso
 
 #### Python
 * [ar2en](https://github.com/maherg/ar2en) - Renames Arabic files and directories into English recursively.
+* [arabic-rtl-kit](https://github.com/mudabbir-ai/arabic-rtl-kit) - Checks text, Markdown, CSV, HTML and Word files for common Arabic RTL issues (Latin punctuation after Arabic, presentation forms copied from PDFs, missing RTL direction) and fixes them in text files.
 * [Arabish](https://github.com/amasad/arabish) - Arabic transliteration in Python. Similar to Yamli.com, Google Ta3reeb, and Microsoft Maren.
 * [date-extractor](https://github.com/DanielJDufour/date-extractor) - Extracts dates from text in Arabic and other languages
 * [hijra](https://github.com/ojuba-org/hijra) - Hijri Islamic Calendar utils in python.
