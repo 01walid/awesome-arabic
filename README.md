@@ -137,6 +137,7 @@ Libraries for working with Arabic language text and data.
 #### Others
 * [Arabic NLP](https://github.com/SemanticFrontiers/ArabicNLP) - Collection of various Arabic NLP and Text Processing Scripts and Utilities.
 * [arabic_nlp](https://github.com/alexrutherford/arabic_nlp) - Tools to normalise and derive sentiment from Arabic text.
+* [arabic-rtl-llm-translation-benchmark](https://github.com/swelzh/arabic-rtl-llm-translation-benchmark) - Open-source (MIT) RTL/BiDi, LaTeX, and code-block preservation benchmark and prompt kit for evaluating local Ollama and cloud LLMs on Arabic & Persian translation.
 * [Minteeq - مِنطيق](http://arabic-tools.github.io/ar-espeak/) - Opensource/free Arabic text to speech solution based on eSpeak.
 * [Python NLTK](https://github.com/nltk/nltk)
 * Ruby-based [nlp_arabic](https://github.com/othmanela/nlp_arabic) - A ruby gem that contains Natural Language Processing tools for Arabic.
