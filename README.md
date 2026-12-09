@@ -179,6 +179,9 @@ Data, databases and content related or useful to Arabic projects.
 #### Arabic Captions
 * [Arabic COCO](https://github.com/canesee-project/Arabic-COCO) - MS COCO Dataset Captions translated in Arabic using Google's Advanced Cloud Translation API.
 
+#### Quran
+* [Quran Data JSON](https://github.com/meibassam/Quran-Data-JSON) - 109 tafsirs (56 in Arabic) and 87 Quran translations in 62 languages as JSON, one file per surah, covering every ayah of the 114 surahs. MIT licensed.
+
 ## Awesome content
 
 * [ar-python](http://www.ar-python.com/) - Learn Python in Arabic.
