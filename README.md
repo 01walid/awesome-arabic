@@ -186,7 +186,7 @@ Data, databases and content related or useful to Arabic projects.
 * [Hsoub Academy](http://academy.hsoub.com/) - Hight quality tutorials about programing, DevOps, UX and Design, Freelancing...
 * [Hsoub I/O](https://io.hsoub.com/) - The Arabic Reddit-like.
 * [informatic-ar](http://informatic-ar.com/) - Arabic content about programming concepts, algorithms, AI ..etc.
-
+* [OctuCode](https://octucode.com/) - Arabic programming education platform with beginner tracks (Python, HTML/CSS/JS, C++, Cyber Security, UX) and a free in-browser code simulator.
 * [Ruby 3arabi](https://ruby3arabi.herokuapp.com/) - Learn Ruby in Arabic.
 
 ## Communities
