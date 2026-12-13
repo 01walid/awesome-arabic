@@ -145,6 +145,7 @@ Libraries for working with Arabic language text and data.
 * [Arabic Keyboard](https://github.com/lokutech/Arabic-Keyboard) - Online Arabic keyboard. Beautiful clean design, no ads.
 * [Arabic Speech Corpus](http://ar.arabicspeechcorpus.com/) - Database for automated Arabic speech.
 * [Tarmeez](https://sourceforge.net/projects/tarmeez) - binary data format for etymological Arabic system.
+* [QuantAgent Reality Benchmark](https://github.com/madonamero8-ship-it/learnai-quant-agent-reality-bench) - MIT-licensed Python benchmark auditing Arabic vs. English financial disclosure tokenization (2.98x `cl100k_base` BPE inflation), Arabic-Indic numeral normalization (-34.5% token/retry savings across Tadawul/DFM/EGX vs. SEC filings), and a live bilingual EN/AR edge simulator.
 
 ## GIT
 
