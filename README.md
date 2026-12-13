@@ -204,6 +204,7 @@ Useful libraries or tools that don't fit in the categories above.
 * [Thawab](https://github.com/ojuba-org/thawab) - Thawab Arabic/Islamic encyclopedia system.
 * [Alpine.js 2.x documentation in Arabic](https://github.com/imAbdelhadi/alpinejs) - ترجمة توثيق مكتبة Alpine.js باللغة العربية.
 * [Yamli](https://www.yamli.com/) - A Smart Arabic Keyboard that allows users to type Arabic without an Arabic keyboard
+* [Harfi](https://keyboard-arabic.com/) - A free online Arabic keyboard for typing Arabic using Latin-letter transliteration or a visual on-screen layout, with one-click automatic harakat (diacritics) generation and export to Word, PDF, or image. Works on desktop and mobile browsers with no installation or sign-up required.
 
 # Contributing
 
