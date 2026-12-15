@@ -82,6 +82,7 @@ CSS frameworks and resources that support RTL layout.
 ## Text rendering
 * https://github.com/harfbuzz/harfbuzz - A Text shaping engine
 * https://github.com/HOST-Oman/libraqm - A library for complex text layout
+* [Sahifa](https://sahifa.dev/en/) - Hosted HTML-to-PDF and screenshot API built on Chromium, so Arabic shaping, RTL and bidi text come out right (useful when dompdf breaks Arabic). Commercial, with a free tier.
 
 ## Fonts
 
