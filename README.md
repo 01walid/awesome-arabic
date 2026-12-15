@@ -95,6 +95,7 @@ Freely available Arabic Fonts.
 ## Browser Extensions
 * [Wudooh (وضوح)](https://github.com/basshelal/Wudooh) - Chrome and Firefox extension that makes Arabic script clearer
 * [Fahm](https://github.com/malikolivier/fahm) - Arabic pop-up dictionary extension for Google Chrome
+* [DialGlide](https://github.com/receive-sms-live/dialglide) - Open-source Chrome extension that finds phone numbers on web pages, including Arabic-Indic and Persian digits, and lets you call, message or copy them. Arabic and English interface.
 
 ## Markdown
 * [Simple Markdown Editor](https://github.com/ahmadajmi/markdown-arabic) - Write Markdown in Arabic.
