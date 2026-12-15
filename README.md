@@ -179,6 +179,9 @@ Data, databases and content related or useful to Arabic projects.
 #### Arabic Captions
 * [Arabic COCO](https://github.com/canesee-project/Arabic-COCO) - MS COCO Dataset Captions translated in Arabic using Google's Advanced Cloud Translation API.
 
+#### Statistics
+* [Saudi Arabia AI Statistics 2026](https://doi.org/10.5281/zenodo.25190857) - Open dataset (CC BY 4.0) of Saudi AI indicators compiled from official sources (SDAIA, GASTAT, Ministry of Commerce), presented in Arabic and English. CSV + documentation on GitHub: saudiwe/saudi-arabia-ai-statistics-2026.
+
 ## Awesome content
 
 * [ar-python](http://www.ar-python.com/) - Learn Python in Arabic.
