@@ -156,6 +156,7 @@ Libraries for working with Arabic language text and data.
 
 * [Arabeyes](http://www.arabeyes.org/%D8%A7%D9%84%D9%82%D8%A7%D9%85%D9%88%D8%B3_%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A) - Arabic Tech dictionary.
 * [arabterm](https://github.com/forzagreen/arabterm) - Extract of [arabterm.org](http://www.arabterm.org/) technical dictionnaries. 150k+ entries in arabic, english, french, and german.
+* [dubai-property-glossary](https://github.com/taza-ae/dubai-property-glossary) - English–Arabic glossary of 157 Dubai property and tenancy terms, each Arabic term as written in the law or Dubai Land Department source it cites.
 * [en_ar_dict](https://github.com/devjustly/en_ar_dict) - English Arabic dictionary written in python and Qt4 (pyside).
 * [FuzzyArabicDict](https://github.com/michelleful/FuzzyArabicDict) - a dictionary app that allows you to look up Arabic words in transliteration.
 * [Nibras](https://github.com/01walid/Nibras) - French-Arabic tech terms for students.
