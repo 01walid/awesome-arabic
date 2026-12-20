@@ -204,6 +204,7 @@ Useful libraries or tools that don't fit in the categories above.
 * [Thawab](https://github.com/ojuba-org/thawab) - Thawab Arabic/Islamic encyclopedia system.
 * [Alpine.js 2.x documentation in Arabic](https://github.com/imAbdelhadi/alpinejs) - ترجمة توثيق مكتبة Alpine.js باللغة العربية.
 * [Yamli](https://www.yamli.com/) - A Smart Arabic Keyboard that allows users to type Arabic without an Arabic keyboard
+* [Damj](https://damjapp.com/) - Free Arabic-first PDF toolkit (merge, compress, convert to/from Word, Excel and PowerPoint, Arabic OCR) that runs entirely in the browser; files are never uploaded.
 
 # Contributing
 
