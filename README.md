@@ -37,6 +37,7 @@ A curated list of awesome projects, libraries, tools, fonts, and dev/design reso
 * [circular-arabic](https://github.com/mapmeld/circular-arabic) - Write Arabic words in a circle or arc using the Canvas element
 * [Oktob.js](https://github.com/Fcmam5/oktob.js) - Force typing in Arabic letters (ex: replaces "a" with "ض" for AZERTY keyboard scheme)
 * [TafgeetJS](https://github.com/mmahgoub/tafgeetjs) - An NPM module to convert currency digits into written Arabic words.
+* [arabic-tafqeet](https://github.com/thaerabunimer-cpu/arabic-tafqeet) - Dependency-free JavaScript library for writing money amounts in Arabic words with grammatical agreement and currency-specific fractional units for 19 currencies.
 * [Accents](https://github.com/Aissaoui-Ahmed/accents/packages/88968) - Provides a simple package check or remove accents from a string use CLI or function, Support multi languages.
 * [arabic-utils](https://github.com/justgo97/arabic-utils) - Provides some utilities to deal with Arabic strings such as removing diacritics, tatweel and more.
 
