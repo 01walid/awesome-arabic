@@ -47,6 +47,10 @@ A curated list of awesome projects, libraries, tools, fonts, and dev/design reso
 ##### Laravel 5.x
 * [arabicdatetime](https://github.com/maherelgamil/arabicdatetime) - Easy and useful tool to get arabic date with arabic characters for laravel 5.1.
 
+##### Laravel
+* [laravel-arabic-skills](https://github.com/Omar-AAyman/laravel-arabic-skills) - Claude Code skills for Arabic Laravel apps: RTL layouts in Filament and Blade, Arabic copy and plurals, Umm al-Qura Hijri dates, and search that matches أ/ا/ة/ه and ignores tashkeel.
+* [laravel-egypt-validation](https://github.com/Omar-AAyman/laravel-egypt-validation) - Validate Egyptian national IDs, mobile and landline numbers, IBANs and tax numbers in Laravel, with Arabic error messages and Arabic-Indic digit support.
+
 ##### Wordpress
 * [Arabic-Webfonts](https://github.com/mandooox/Arabic-Webfonts) - WordPress plugin which allow you to add Arabic fonts easily to any theme without coding.
 
