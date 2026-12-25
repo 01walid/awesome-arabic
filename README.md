@@ -32,7 +32,8 @@ A curated list of awesome projects, libraries, tools, fonts, and dev/design reso
 * [Hijri.js](https://github.com/xsoh/Hijri.js) - A tool for Hijri calender (based on Umm al-Qura calculations) in Javascript.
 * [jsastem](https://github.com/ejtaal/jsastem) - JavaScript Arabic Stemmer.
 * [moment-hijri](https://github.com/xsoh/moment-hijri) -  A Hijri calendar (based on Umm al-Qura calculations) plugin for moment.js.
-* [n2words](https://github.com/forzagreen/n2words) - Convert numerical numbers to written numbers, in arabic (and other languages).
+* [n2words](https://github.com/forzagreen/n2words) - Convert numerical numbers to written numbers, in arabic (and other languages)
+* [Abdelhamed Commerce MCP](https://github.com/elalmy/abdelhamed-commerce-mcp) - Offline Docker MCP server for Egypt & GCC e-commerce: Arabic phone and city normalization, tafqeet across 20 currencies, ad match hashing, and COD profit math (MIT)..
 * [aln9](https://github.com/mkhDev/aln9) -  A lightweight markup language designed for Arabic text.
 * [circular-arabic](https://github.com/mapmeld/circular-arabic) - Write Arabic words in a circle or arc using the Canvas element
 * [Oktob.js](https://github.com/Fcmam5/oktob.js) - Force typing in Arabic letters (ex: replaces "a" with "ض" for AZERTY keyboard scheme)
@@ -91,6 +92,7 @@ Freely available Arabic Fonts.
 * [Flat font](http://fonts.jozoor.com/flat-font/) - arabic font (Only Regular weight is available for free)..
 * [Jozoor font](http://fonts.jozoor.com/jozoor-font/) - Jozoor arabic font (Only Regular weight is available for free).
 * [sahl-naskh](https://github.com/khaledhosny/sahl-naskh) - A fork of Droid Arabic Naskh font fixing some of the issues in the original font.
+* [Yafta (يافطة)](https://github.com/elalmy/yafta) - Bold Arabic and Latin marker display font for ad headlines and thumbnails under the SIL OFL.
 
 ## Browser Extensions
 * [Wudooh (وضوح)](https://github.com/basshelal/Wudooh) - Chrome and Firefox extension that makes Arabic script clearer
