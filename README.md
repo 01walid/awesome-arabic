@@ -42,6 +42,7 @@ A curated list of awesome projects, libraries, tools, fonts, and dev/design reso
 
 #### PHP
 * [Ar-PHP](http://www.ar-php.org/) - A set of PHP classes developed to enhance Arabic web applications by providing set of tools includes stem-based searching, translitiration, soundex, Hijri calendar, charset detection and converter, spell numbers, keyboard language, Muslim prayer time, auto-summarization, and more...
+* [arabic-helpers](https://github.com/mohmad-dev/arabic-helpers) - Framework-agnostic PHP helpers for Arabic text and Egyptian data: mobile numbers, digits, slugs, normalization, EGP formatting, and Arabic pluralization.
 * [The PHP League Website in Arabic](https://thephpleague.com/ar/).
 
 ##### Laravel 5.x
