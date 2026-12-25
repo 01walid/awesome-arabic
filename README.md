@@ -204,6 +204,7 @@ Useful libraries or tools that don't fit in the categories above.
 * [Thawab](https://github.com/ojuba-org/thawab) - Thawab Arabic/Islamic encyclopedia system.
 * [Alpine.js 2.x documentation in Arabic](https://github.com/imAbdelhadi/alpinejs) - ترجمة توثيق مكتبة Alpine.js باللغة العربية.
 * [Yamli](https://www.yamli.com/) - A Smart Arabic Keyboard that allows users to type Arabic without an Arabic keyboard
+* [creative-studio-ai-skills](https://github.com/ahmedbsahar/creative-studio-ai-skills) - 109 Arabic agent skills for Arabic/Iraqi voice-over pronunciation, motion graphics and video production, and social media. Install: `npx skills add ahmedbsahar/creative-studio-ai-skills`.
 
 # Contributing
 
