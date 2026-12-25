@@ -195,6 +195,7 @@ Data, databases and content related or useful to Arabic projects.
 
 ## ebooks
 * [Nextjs-Arabic-Handbook](https://github.com/imAbdelhadi/nextjs-arabic-handbook) - كتيّب تعلم Next.js بالعربية
+* [ScribeTools Library](https://scribetools.com/ar/library) - About 5,000 volumes of classical Arabic books, with searchable text beside the scan of each page. Free, no account needed.
 
 ## Miscellaneous
 
