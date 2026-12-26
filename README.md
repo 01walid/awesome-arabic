@@ -82,6 +82,7 @@ CSS frameworks and resources that support RTL layout.
 ## Text rendering
 * https://github.com/harfbuzz/harfbuzz - A Text shaping engine
 * https://github.com/HOST-Oman/libraqm - A library for complex text layout
+* [harf](https://github.com/divan-eg/harf) - A small C library for Arabic shaping, bidi and line breaking on displays that draw one code point at a time.
 
 ## Fonts
 
