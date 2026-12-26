@@ -145,6 +145,7 @@ Libraries for working with Arabic language text and data.
 * [Arabic Keyboard](https://github.com/lokutech/Arabic-Keyboard) - Online Arabic keyboard. Beautiful clean design, no ads.
 * [Arabic Speech Corpus](http://ar.arabicspeechcorpus.com/) - Database for automated Arabic speech.
 * [Tarmeez](https://sourceforge.net/projects/tarmeez) - binary data format for etymological Arabic system.
+* [MedScale](https://github.com/AbdulazizShehri/MedScale) - Local-first healthcare AI research toolkit with Arabic and English de-identification support, including Arabic-Indic numerals, Hijri date shifting and right-to-left text isolation.
 
 ## GIT
 
