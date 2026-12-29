@@ -72,6 +72,7 @@ CSS frameworks and resources that support RTL layout.
 * [Bootstrap 3 RTL](https://github.com/morteza/bootstrap-rtl) - RTL Theme for Bootstrap v3.x.
 * [Bootstrap 4 RTL](https://github.com/MahdiMajidzadeh/bootstrap-v4-rtl) - RTL Theme for Bootstrap v4.x.
 * [Foundation 5](http://foundation.zurb.com/) - A CSS framework that natively supports RTL layouts.
+* [KUiUx](https://github.com/kevy6/kuiux) - Arabic-first UI skill for coding agents: RTL rules, 100 interface patterns, a table of 15 Arabic font families, and three complete RTL example pages.
 * [MaterializeCSS](https://github.com/MahdiMajidzadeh/materialize-rtl) - MaterializeCSS supports RTL layouts.
 * [UIkit](https://getuikit.com/docs/rtl) -  A lightweight and modular front-end framework that supports RTL layouts.
 * [PaperCSS-RTL](https://github.com/bitsnaps/papercss-rtl) - A fork of the less formal CSS framework paperCSS with RTL & arabic support.
